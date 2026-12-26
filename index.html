@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark">
+  <title>Мои проекты — Чисто Так и PC Control Center</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./gallery.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="author">m0rtalpon</div><h1>Мои проекты<span>.</span></h1>
+    <div class="grid">
+      <article>
+        <div class="cover sky">
+          <img src="./chistotak.jpg" width="1295" height="800" alt="Главная страница Чисто Так с кнопкой заказа уборки">
+        </div>
+        <div class="info">
+          <h2>Чисто Так</h2>
+          <p>Сайт клининговой компании в Каменском. Здесь можно выбрать услугу и заказать уборку квартиры, дома или офиса.</p>
+          <div class="actions">
+            <span class="type">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M3 12h18"/></svg>
+              Веб-сайт · с Chypka
+            </span>
+            <a class="open" href="https://chistotak-kamianske.com/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Чисто Так в новой вкладке">
+              Открыть
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article>
+        <div class="cover sea">
+          <img src="./overview.png" width="1280" height="800" alt="Обзор системы в PC Control Center с графиком нагрузки процессора">
+        </div>
+        <div class="info">
+          <h2>PC Control Center</h2>
+          <p>Приложение для Windows 10 и 11 (x64). Показывает нагрузку и температуру компонентов, помогает управлять процессами и находить большие файлы.</p>
+          <div class="actions">
+            <a class="get" href="https://github.com/m0rtalpon/m0rtalpon/releases/download/v1.0.0/PC-Control-Center-Setup-Offline-x64.exe" aria-label="Скачать установщик PC Control Center для Windows x64">Скачать EXE ↓</a>
+            <a class="portable" href="https://github.com/m0rtalpon/m0rtalpon/releases/download/v1.0.0/PC-Control-Center-Portable-x64.zip" aria-label="Скачать Portable ZIP для Windows x64">Portable ZIP</a>
+            <a class="open shots" id="show" href="./overview.png" aria-label="Открыть галерею PC Control Center" aria-haspopup="dialog">
+              Скриншоты
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+  <dialog aria-labelledby="app-name">
+    <div class="viewer">
+      <header>
+        <strong id="app-name">PC Control Center</strong>
+        <button type="button" id="close" aria-label="Закрыть" autofocus>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg>
+        </button>
+      </header>
+      <a id="full" href="./overview.png" target="_blank" rel="noopener noreferrer" aria-label="Посмотреть скриншот в полном размере">
+        <img width="1280" height="800" src="./overview.png" alt="Обзор системы">
+      </a>
+      <footer>
+        <button type="button" id="prev" aria-label="Предыдущий скриншот">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+        </button>
+        <span aria-live="polite" aria-atomic="true" id="caption"></span>
+        <button type="button" id="next" aria-label="Следующий скриншот">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </button>
+      </footer>
+    </div>
+  </dialog>
+</body>
+</html>
